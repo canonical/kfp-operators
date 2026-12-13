@@ -17,7 +17,7 @@ resources:
   oci-image:
     type: oci-image
     description: Backing OCI image
-    upstream-source: docker.io/charmedkubeflow/api-server:2.18.0-75f2eed-20261122182957
+    upstream-source: docker.io/charmedkubeflow/api-server:2.18.0-e78318d-20261201041150
 requires:
   relational-db:
     interface: mysql_client
