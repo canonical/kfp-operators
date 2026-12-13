@@ -54,7 +54,7 @@ options:
   launcher-image:
     type: string
     # Source: https://github.com/kubeflow/pipelines/blob/2.18.0/manifests/kustomize/base/pipeline/ml-pipeline-apiserver-deployment.yaml#L229-L230
-    default: "docker.io/charmedkubeflow/kfp-launcher:2.18.0-9bac0a6-20261118142823"
+    default: "docker.io/charmedkubeflow/kfp-launcher:2.18.0-e78318d-20261201041135"
     description: Launcher image used during a pipeline's steps.
   driver-image:
     type: string
