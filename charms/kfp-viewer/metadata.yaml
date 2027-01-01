@@ -14,7 +14,7 @@ resources:
   kfp-viewer-image:
     type: oci-image
     description: OCI image for KFP Viewer
-    upstream-source: docker.io/charmedkubeflow/viewer-crd-controller:2.18.0-1a3e61f-20261120082639
+    upstream-source: docker.io/charmedkubeflow/viewer-crd-controller:2.18.0-843d16f-20270101040721
 requires:
   logging:
     interface: loki_push_api
